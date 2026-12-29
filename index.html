@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ViajaBem Chat Financeiro - banco de teste via MCP</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <h1>ViajaBem · Chat Financeiro</h1>
+      <p>O banco onde o cliente já está: no chat da agência de viagens, na hora de decidir a próxima viagem.</p>
+    </div>
+    <span class="selo">Dados fictícios de sandbox</span>
+  </header>
+
+  <div class="aviso" role="note">
+    Ambiente de teste: contas, saldos e transações são fictícios, no formato de um Item de sandbox da Plaid.
+    Nenhum dado real é acessado e nenhuma chave fica neste app. Valores em dólar com conversão ilustrativa
+    fixa de R$ 5,40 por dólar, declarada aqui e nas respostas.
+  </div>
+
+  <main class="layout">
+    <aside class="painel" aria-label="Resumo das contas">
+      <h2>Suas contas de teste</h2>
+      <div id="contas"></div>
+      <h2>Como a resposta chega</h2>
+      <ol class="fluxo">
+        <li>Você pergunta em português no chat.</li>
+        <li>O assistente escolhe a ferramenta MCP equivalente (Pluggy para documentação, Plaid para dados).</li>
+        <li>A ferramenta devolve contas, saldos ou transações do Item de teste.</li>
+        <li>O assistente traduz o sinal da Plaid (positivo é saída) e responde em linguagem simples.</li>
+      </ol>
+      <p class="nota">Cada resposta mostra a ferramenta chamada, para o caminho ficar visível.</p>
+    </aside>
+
+    <section class="chat" aria-label="Conversa com o assistente">
+      <div id="mensagens" class="mensagens" aria-live="polite"></div>
+      <div class="sugestoes" id="sugestoes"></div>
+      <form id="formulario" class="entrada">
+        <label class="oculto" for="pergunta">Sua pergunta</label>
+        <input id="pergunta" type="text" autocomplete="off"
+          placeholder="Pergunte: qual é o meu saldo?">
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    Projeto de portfólio de Luiz Otávio de Souza Azevedo. Etapa 1 do desafio: dados locais bem explicados,
+    com a configuração dos servidores MCP da Pluggy e da Plaid documentada no repositório.
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/engine.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

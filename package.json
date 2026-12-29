@@ -1,0 +1,1 @@
+{"description":"Chat financeiro em português sobre um banco de teste, com MCP da Pluggy (documentação) e da Plaid (sandbox). Dados fictícios.","name":"chat-financeiro-mcp","private":true,"scripts":{"evidencias":"node scripts/gerar-evidencias.js","start":"python3 -m http.server 8000","test":"node --test tests/engine.test.js"},"version":"1.0.0"}
